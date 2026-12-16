@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#173b34">
+  <meta name="description" content="Simulasi ujian TI5003 Pemodelan dan Berpikir Sistem: 100 soal pilihan ganda dengan hasil instan dan pembahasan lengkap.">
+  <title>Ujian Pemodelan &amp; Berpikir Sistem · TI5003</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173b34'/%3E%3Cg fill='none' stroke='%23f3ecdf' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='18' cy='32' r='6'/%3E%3Ccircle cx='45' cy='18' r='6'/%3E%3Ccircle cx='45' cy='46' r='6'/%3E%3Cpath d='M23 29l16-8M23 35l16 8M45 24v16'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/questions.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-network" viewBox="0 0 24 24">
+      <circle cx="5" cy="12" r="2.6"/><circle cx="18.5" cy="5.8" r="2.6"/><circle cx="18.5" cy="18.2" r="2.6"/>
+      <path d="M7.2 10.8l9-3.7M7.2 13.2l9 3.7M18.5 8.4v7.2"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4.5 12h15M13 5.5l6.5 6.5L13 18.5"/></symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19.5 12h-15M11 5.5L4.5 12 11 18.5"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.2" height="6.2" rx="1.4"/><rect x="13.8" y="4" width="6.2" height="6.2" rx="1.4"/><rect x="4" y="13.8" width="6.2" height="6.2" rx="1.4"/><rect x="13.8" y="13.8" width="6.2" height="6.2" rx="1.4"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6.5L9.2 17.3 4 12.1"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 5.5c2.8-.6 5.5-.2 8 1.4v12.3c-2.5-1.6-5.2-2-8-1.4V5.5z"/><path d="M20 5.5c-2.8-.6-5.5-.2-8 1.4v12.3c2.5-1.6 5.2-2 8-1.4V5.5z"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2.8l1.7 5.7 5.7 1.7-5.7 1.7L12 17.6l-1.7-5.7-5.7-1.7 5.7-1.7L12 2.8z"/><path d="M19 16.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7.7-2.3z"/></symbol>
+    <symbol id="icon-rotate" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 1 0-.7 4.8"/><path d="M20 4.5v7h-7"/></symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.8v5.7c0 4.2-2.8 7.6-7 9.5-4.2-1.9-7-5.3-7-9.5V5.8L12 3z"/><path d="M9 12l2.1 2.1L15.2 10"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.7v.2"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M6 21V4M6 4.5h11.5l-2.3 4 2.3 4H6"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.7"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M9 7V4.5h6V7M6.5 7l1 12.5h9l1-12.5M10 11v4.5M14 11v4.5"/></symbol>
+    <symbol id="icon-trend" viewBox="0 0 24 24"><path d="M4 17l5.2-5.2 3.6 3.2L20 7"/><path d="M15.5 7H20v4.5"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12 7 4.8z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 1.5M9.2 2.8h5.6M12 2.8v2.7"/></symbol>
+  </svg>
+
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <div id="app">
+    <!-- ============================== HOME ============================== -->
+    <section id="screen-home" class="screen screen--home">
+      <header class="home-header wrap">
+        <button class="brand brand--button" type="button" data-action="home" aria-label="Sistemika — kembali ke beranda">
+          <span class="brand__mark"><svg class="icon"><use href="#icon-network"></use></svg></span>
+          <span class="brand__text">
+            <span class="brand__name">Sistemika</span>
+            <span class="brand__sub">Ruang uji TI5003</span>
+          </span>
+        </button>
+        <nav class="home-nav" aria-label="Navigasi halaman">
+          <a href="#cara-kerja">Cara kerja</a>
+          <a href="#cakupan">Cakupan materi</a>
+          <button type="button" id="guide-btn" class="nav-button">Panduan</button>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <div class="wrap resume-wrap" id="resume-wrap" hidden>
+          <div class="resume-banner" role="status">
+            <span class="resume-banner__icon"><svg class="icon"><use href="#icon-rotate"></use></svg></span>
+            <div class="resume-banner__text">
+              <p class="mini-label">Sesi yang belum selesai</p>
+              <p><strong id="resume-title">Ujian sedang berjalan</strong> <span id="resume-detail"></span></p>
+            </div>
+            <div class="resume-banner__actions">
+              <button type="button" class="btn btn--primary btn--small" id="resume-btn">Lanjutkan</button>
+              <button type="button" class="btn btn--text-light btn--small" id="discard-session-btn">Buang</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="hero wrap" aria-labelledby="hero-title">
+          <div class="hero__copy">
+            <p class="eyebrow"><span class="eyebrow__rule"></span>Latihan ujian · TI5003</p>
+            <h1 id="hero-title">Pemodelan <span class="amp">&amp;</span><br><em>Berpikir Sistem</em></h1>
+            <p class="hero__lead">Uji pemahamanmu lewat 100 soal pilihan ganda. Begitu kamu memilih jawaban, benar atau salahnya langsung terlihat—lengkap dengan pembahasan yang bisa kamu pelajari saat itu juga.</p>
+
+            <ul class="hero-features" aria-label="Keunggulan latihan">
+              <li>
+                <span class="hero-features__num">01</span>
+                <span><strong>Umpan balik seketika</strong><small>Pilih opsi A–E, hasilnya langsung muncul. Tidak perlu menunggu selesai.</small></span>
+              </li>
+              <li>
+                <span class="hero-features__num">02</span>
+                <span><strong>Pembahasan yang menjelaskan</strong><small>Alasan kunci, kekeliruan tiap opsi, sampai catatan konsepnya.</small></span>
+              </li>
+              <li>
+                <span class="hero-features__num">03</span>
+                <span><strong>Terasa seperti ujian sungguhan</strong><small>Navigator soal, batas waktu opsional, skor akhir, dan ulasan lengkap.</small></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero__stage">
+            <span class="deco-orbit deco-orbit--one" aria-hidden="true"></span>
+            <span class="deco-orbit deco-orbit--two" aria-hidden="true"></span>
+            <aside class="setup-card" id="mulai" aria-labelledby="setup-title">
+              <div class="setup-card__top">
+                <span class="mini-label mini-label--light">Sesi baru</span>
+                <span class="instant-badge"><svg class="icon"><use href="#icon-spark"></use></svg>Umpan balik instan</span>
+              </div>
+              <h2 id="setup-title">Mulai ujian</h2>
+              <p class="setup-card__desc">Pilih cakupan materi dan atur ritme belajarmu. Semua soal dalam cakupan bisa dikerjakan dalam satu sesi.</p>
+              <form id="setup-form" novalidate>
+                <div class="field">
+                  <label for="scope-select">Cakupan materi</label>
+                  <div class="select-shell">
+                    <select id="scope-select" name="scope"></select>
+                    <svg class="icon select-shell__icon"><use href="#icon-chevron-down"></use></svg>
+                  </div>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="count-select">Jumlah soal</label>
+                    <div class="select-shell">
+                      <select id="count-select" name="count"></select>
+                      <svg class="icon select-shell__icon"><use href="#icon-chevron-down"></use></svg>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="timer-select">Batas waktu</label>
+                    <div class="select-shell">
+                      <select id="timer-select" name="timer">
+                        <option value="0">Tanpa batas</option>
+                        <option value="30">30 menit</option>
+                        <option value="60">60 menit</option>
+                        <option value="90">90 menit</option>
+                        <option value="120">120 menit</option>
+                      </select>
+                      <svg class="icon select-shell__icon"><use href="#icon-chevron-down"></use></svg>
+                    </div>
+                  </div>
+                </div>
+                <label class="check-row" for="shuffle-toggle">
+                  <input type="checkbox" id="shuffle-toggle" name="shuffle">
+                  <span class="check-row__box" aria-hidden="true"><svg class="icon"><use href="#icon-check"></use></svg></span>
+                  <span class="check-row__text"><strong>Acak urutan soal</strong><small>Latihan lebih menantang karena urutan tidak mengikuti bank.</small></span>
+                </label>
+                <button type="submit" class="btn btn--cream setup-card__submit">
+                  <span>Mulai ujian</span>
+                  <span class="btn__icon"><svg class="icon"><use href="#icon-arrow-right"></use></svg></span>
+                </button>
+                <p class="setup-card__note"><svg class="icon"><use href="#icon-shield"></use></svg>Tanpa akun. Progres tersimpan otomatis di perangkat ini.</p>
+              </form>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section wrap" id="cara-kerja" aria-labelledby="how-title">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="eyebrow__rule"></span>Alur belajar</p>
+              <h2 id="how-title">Seperti ujian, tapi <em>tidak membiarkanmu menebak-nebak.</em></h2>
+            </div>
+            <p class="section-head__note">Tiga langkah sederhana. Semua yang kamu butuhkan untuk memahami soal ada di satu layar.</p>
+          </div>
+          <div class="how-grid">
+            <article class="how-card how-card--answer">
+              <div class="how-card__visual">
+                <span class="fake-q">Pilih satu jawaban yang paling tepat.</span>
+                <div class="fake-options">
+                  <span class="fake-option"><b>A</b><i></i></span>
+                  <span class="fake-option fake-option--chosen"><b>B</b><i></i><svg class="icon"><use href="#icon-check"></use></svg></span>
+                  <span class="fake-option"><b>C</b><i></i></span>
+                </div>
+              </div>
+              <div class="how-card__copy">
+                <span class="step-label">Langkah 01</span>
+                <h3>Klik jawabanmu</h3>
+                <p>Pilih salah satu dari lima opsi. Setelah dipilih, jawaban terkunci supaya hasilnya jujur.</p>
+              </div>
+            </article>
+            <article class="how-card how-card--feedback">
+              <div class="how-card__visual">
+                <div class="mini-feedback">
+                  <div class="mini-feedback__top"><span class="mini-feedback__icon"><svg class="icon"><use href="#icon-check"></use></svg></span><div><b>Tepat sekali!</b><small>Kunci jawaban: B</small></div></div>
+                  <div class="mini-feedback__line"></div>
+                  <div class="mini-feedback__line mini-feedback__line--short"></div>
+                  <div class="mini-feedback__label">Kenapa jawabannya begitu?</div>
+                  <div class="mini-feedback__line"></div>
+                  <div class="mini-feedback__line"></div>
+                  <div class="mini-feedback__line mini-feedback__line--short"></div>
+                </div>
+              </div>
+              <div class="how-card__copy">
+                <span class="step-label">Langkah 02</span>
+                <h3>Lihat hasil &amp; pembahasan</h3>
+                <p>Benar atau salah langsung ditandai. Pembahasan dan kekeliruan opsi lain terbuka di bawah soal.</p>
+              </div>
+            </article>
+            <article class="how-card how-card--result">
+              <div class="how-card__visual">
+                <div class="mini-score">
+                  <div class="mini-score__ring"><span>86</span></div>
+                  <div class="mini-score__info">
+                    <small>SKOR AKHIR</small>
+                    <div class="mini-bars"><i style="--w:86%"></i><i style="--w:72%"></i><i style="--w:94%"></i></div>
+                    <span class="mini-score__caption">Siap diulas per kategori</span>
+                  </div>
+                </div>
+              </div>
+              <div class="how-card__copy">
+                <span class="step-label">Langkah 03</span>
+                <h3>Tuntaskan &amp; ulas</h3>
+                <p>Dapatkan skor, rincian penguasaan tiap kategori, lalu ulangi soal yang belum benar.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section wrap" id="cakupan" aria-labelledby="coverage-title">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="eyebrow__rule"></span>Cakupan bank soal</p>
+              <h2 id="coverage-title">Tiga rumpun, <em>lima belas kategori.</em></h2>
+            </div>
+            <p class="section-head__note">Pilih rumpun atau kategori tertentu dari kartu di bawah untuk memfokuskan sesi belajarmu.</p>
+          </div>
+          <div class="tracks" id="category-cards"></div>
+        </section>
+
+        <section class="section wrap" id="history" aria-labelledby="history-title" hidden>
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="eyebrow__rule"></span>Jejak belajar</p>
+              <h2 id="history-title">Aktivitas terakhir</h2>
+            </div>
+            <button type="button" class="btn btn--text" id="clear-history-btn">Hapus riwayat</button>
+          </div>
+          <div class="history-list" id="history-list"></div>
+        </section>
+      </main>
+
+      <footer class="home-footer">
+        <div class="wrap home-footer__inner">
+          <div class="home-footer__brand">
+            <span class="brand__mark brand__mark--small"><svg class="icon"><use href="#icon-network"></use></svg></span>
+            <span>Sistemika <span class="home-footer__sep">/</span> Latihan ujian TI5003</span>
+          </div>
+          <p>Disusun dari <em>Bank Soal PG Pemodelan dan Berpikir Sistem</em> · 100 soal, kunci, dan pembahasan. Progres serta riwayat hanya tersimpan di browser perangkat ini.</p>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ============================== EXAM ============================== -->
+    <section id="screen-exam" class="screen screen--exam" aria-label="Ujian berlangsung" hidden>
+      <header class="exam-topbar">
+        <div class="exam-topbar__inner">
+          <div class="brand brand--compact">
+            <span class="brand__mark"><svg class="icon"><use href="#icon-network"></use></svg></span>
+            <span class="brand__text">
+              <span class="brand__name">Sistemika</span>
+              <span class="brand__sub">TI5003 · Pemodelan &amp; Berpikir Sistem</span>
+            </span>
+          </div>
+          <div class="exam-topbar__status">
+            <span class="exam-position" id="exam-position">Soal 1 dari 100</span>
+            <span class="timer-chip" id="exam-timer" title="Waktu pengerjaan">
+              <svg class="icon"><use href="#icon-clock"></use></svg>
+              <span id="exam-timer-label">00:00</span>
+            </span>
+          </div>
+          <div class="exam-topbar__actions">
+            <button type="button" class="btn btn--ghost btn--small only-mobile" id="open-nav-btn" aria-controls="exam-sidebar" aria-expanded="false" aria-label="Buka daftar soal">
+              <svg class="icon"><use href="#icon-grid"></use></svg>
+              <span>Daftar soal</span>
+            </button>
+            <button type="button" class="btn btn--ghost-dark btn--small" id="finish-exam-btn" aria-label="Akhiri ujian">
+              <svg class="icon"><use href="#icon-flag"></use></svg>
+              <span class="finish-label finish-label--full">Akhiri ujian</span>
+              <span class="finish-label finish-label--short">Akhiri</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="exam-layout">
+        <div class="exam-sidebar-shell">
+          <aside class="exam-sidebar" id="exam-sidebar" aria-label="Navigasi soal">
+            <div class="exam-sidebar__head">
+              <div>
+                <p class="mini-label">Sesi berjalan</p>
+                <p class="exam-sidebar__scope" id="side-scope">Semua soal</p>
+              </div>
+              <button type="button" class="icon-button only-mobile" id="close-nav-btn" aria-label="Tutup daftar soal">
+                <svg class="icon"><use href="#icon-close"></use></svg>
+              </button>
+            </div>
+            <div class="progress-card">
+              <div class="progress-card__row">
+                <span>Terjawab</span>
+                <strong id="side-progress-label">0 / 100</strong>
+              </div>
+              <div class="progress-track"><span class="progress-fill" id="side-progress-fill"></span></div>
+              <div class="progress-card__stats">
+                <span><i class="dot dot--correct"></i>Benar <b id="side-correct">0</b></span>
+                <span><i class="dot dot--wrong"></i>Salah <b id="side-wrong">0</b></span>
+              </div>
+            </div>
+            <div class="sidebar-nav-head">
+              <p class="mini-label">Navigasi soal</p>
+              <span class="sidebar-nav-head__hint">Pilih nomor</span>
+            </div>
+            <nav class="question-grid" id="question-grid" aria-label="Daftar nomor soal"></nav>
+            <div class="sidebar-legend" aria-label="Keterangan warna nomor soal">
+              <span><i class="legend-mark legend-mark--current"></i>Sedang dikerjakan</span>
+              <span><i class="legend-mark legend-mark--correct"></i>Benar</span>
+              <span><i class="legend-mark legend-mark--wrong"></i>Salah</span>
+            </div>
+            <button type="button" class="btn btn--sidebar-finish" id="side-finish-btn">
+              <svg class="icon"><use href="#icon-flag"></use></svg>
+              Akhiri &amp; lihat hasil
+            </button>
+          </aside>
+        </div>
+
+        <main class="exam-main" id="exam-main">
+          <article class="question-card" id="question-card" aria-labelledby="q-stem">
+            <div class="question-card__meta" id="q-meta"></div>
+            <div class="question-card__head">
+              <div class="question-card__position">
+                <span class="question-kicker" id="q-kicker">Soal 01</span>
+                <span class="question-total" id="q-total"></span>
+              </div>
+              <span class="question-origin" id="q-origin"></span>
+            </div>
+            <h1 class="question-stem" id="q-stem"></h1>
+            <div class="options" id="options-list" role="group" aria-label="Pilihan jawaban"></div>
+            <div class="feedback-panel" id="feedback-panel" aria-live="polite" hidden></div>
+          </article>
+
+          <div class="exam-controls">
+            <button type="button" class="btn btn--outline" id="prev-btn">
+              <svg class="icon"><use href="#icon-arrow-left"></use></svg>
+              <span>Sebelumnya</span>
+            </button>
+            <p class="key-hint">Tips keyboard: tekan <kbd>A</kbd>–<kbd>E</kbd> untuk menjawab, <kbd>←</kbd> <kbd>→</kbd> untuk berpindah soal.</p>
+            <button type="button" class="btn btn--primary" id="next-btn">
+              <span>Soal berikutnya</span>
+              <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+            </button>
+          </div>
+        </main>
+      </div>
+      <div class="sidebar-overlay" id="sidebar-overlay" hidden></div>
+    </section>
+
+    <!-- ============================== RESULT ============================== -->
+    <section id="screen-result" class="screen screen--result" hidden>
+      <header class="home-header wrap">
+        <button class="brand brand--button" type="button" data-action="home" aria-label="Sistemika — kembali ke beranda">
+          <span class="brand__mark"><svg class="icon"><use href="#icon-network"></use></svg></span>
+          <span class="brand__text">
+            <span class="brand__name">Sistemika</span>
+            <span class="brand__sub">Ruang uji TI5003</span>
+          </span>
+        </button>
+        <span class="result-header-label">Hasil ujian</span>
+      </header>
+      <main class="wrap result-main" id="result-content"></main>
+    </section>
+  </div>
+
+  <dialog class="app-dialog" id="app-dialog" aria-labelledby="dialog-title">
+    <div class="app-dialog__inner">
+      <header class="app-dialog__head">
+        <div>
+          <p class="mini-label" id="dialog-kicker">Sistemika</p>
+          <h2 id="dialog-title">Judul</h2>
+        </div>
+        <button type="button" class="icon-button" id="dialog-close-btn" aria-label="Tutup dialog">
+          <svg class="icon"><use href="#icon-close"></use></svg>
+        </button>
+      </header>
+      <div class="app-dialog__body" id="dialog-body"></div>
+      <footer class="app-dialog__actions" id="dialog-actions"></footer>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>
+    <div class="noscript">Situs ini membutuhkan JavaScript untuk menampilkan soal dan pembahasan. Aktifkan JavaScript di browser, lalu muat ulang halaman.</div>
+  </noscript>
+</body>
+</html>
